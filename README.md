@@ -14,7 +14,7 @@ Nothing to call: loading is enough.
 
 | Rove feature | Rove alone | With cl-stack-rove |
 |---|---|---|
-| `rove:with-local-envs`, `rove:run :env` | SBCL, CCL, ECL, LispWorks, Miser. On ABCL: `rove:environment-setter-missing`, with a message that names this system | ABCL too, through [process-protocol](https://github.com/egao1980/process-protocol): the variables change for `uiop:getenv` and for child processes |
+| `rove:with-local-envs`, `rove:run :env` | SBCL, CCL, ECL, LispWorks, Miser. On ABCL: `rove:environment-setter-missing`. Load this system there | ABCL too, through [process-protocol](https://github.com/egao1980/process-protocol): the variables change for `uiop:getenv` and for child processes |
 
 A suite needs it only when it changes environment variables on ABCL. Timeouts, `deftest-parametrize`, JUnit XML, `rove/mock` and `rove/property` need plain Rove only, and fixtures are in [rove-fixtures](https://github.com/egao1980/rove-fixtures).
 
